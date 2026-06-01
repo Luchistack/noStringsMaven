@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/SeekerApp Maven/SeekerAppMaven.iml" filepath="$PROJECT_DIR$/SeekerApp Maven/SeekerAppMaven.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/noStringsMaven.iml" filepath="$PROJECT_DIR$/.idea/noStringsMaven.iml" />
+    </modules>
+  </component>
+</project>
